@@ -74,6 +74,7 @@ GigTax converts unstructured SMS data into a clean, categorized income ledger.
 - `RECEIVE_SMS`
 
 > Used only for extracting transaction-related messages.
+> Extacts sms with the registred organisation only
 
 ---
 
